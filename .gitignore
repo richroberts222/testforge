@@ -1,0 +1,4 @@
+# Keeps the repository clean by excluding installed dependencies and generated Playwright output.
+node_modules/
+playwright-report/
+test-results/
