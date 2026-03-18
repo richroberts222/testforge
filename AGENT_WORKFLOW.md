@@ -45,12 +45,14 @@ Branch naming:
 ---
 
 ## 3. Documentation Rules
-1. Every meaningful task must create or update a file in `/docs`
+1. Every meaningful task must create a NEW numbered file in `/docs` rather than reusing an older task doc, unless the work is a direct continuation of the same unfinished task
 2. Files must follow ordered naming:
 
 - `001-setup-report.md`
 - `002-<task-name>.md`
 - `003-<task-name>.md`
+
+If an MCP command explicitly provides the required doc filename, that exact filename must be used.
 
 3. Each document MUST include:
 
@@ -58,6 +60,8 @@ Branch naming:
 - Date
 - Branch name
 - Commit hash (final, after commit)
+- Playwright version
+- Node version (or `unknown/not captured` if unavailable)
 - Summary
 - Steps taken
 - Files created or modified
