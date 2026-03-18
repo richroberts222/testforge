@@ -2,7 +2,7 @@
 
 - Date: 2026-03-17
 - Branch name: `docs/agent-workflow-update`
-- Commit hash: `TBD`
+- Commit hash: `03dffb12e0f7ce17362c3fc6ae5b9f374ae5098e`
 - Playwright version: `1.58.2`
 - Node version: `v24.11.1`
 
@@ -16,6 +16,7 @@ Updated the repository workflow rules with minimal changes so task documentation
 4. Created and switched to the `docs/agent-workflow-update` branch.
 5. Updated `AGENT_WORKFLOW.md` with the requested documentation rule refinements.
 6. Created this task document with a placeholder commit hash.
+7. Committed the workflow update and captured the resulting commit hash.
 
 ## Files created or modified
 - `AGENT_WORKFLOW.md` — updated the documentation rules while preserving the existing structure and intent.
@@ -30,7 +31,10 @@ Updated the repository workflow rules with minimal changes so task documentation
 - `git switch -c docs/agent-workflow-update`
 - `node -v`
 - `npx playwright --version`
+- `git add AGENT_WORKFLOW.md docs/002-workflow-update.md`
+- `git commit -m "Refine agent workflow documentation rules"`
+- `git rev-parse HEAD`
 
 ## Notes / observations
 - The workflow file was updated minimally and its overall intent was preserved.
-- The commit hash remains `TBD` until the first commit for this task is created.
+- This document was updated after the first task commit so it can record the real hash in a separate follow-up commit.
